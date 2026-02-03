@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "Secure Timestamp Camera",
+    "slug": "secure-timestamp-camera",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a1a2e"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sfdph.securetimestampcamera",
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app requires camera access to capture forensically-timestamped inspection photos.",
+        "NSLocationWhenInUseUsageDescription": "This app requires location access to embed GPS coordinates in inspection photos for legal evidence.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "This app requires location access to embed GPS coordinates in inspection photos for legal evidence.",
+        "NSPhotoLibraryUsageDescription": "This app saves timestamped inspection photos to your photo library.",
+        "NSPhotoLibraryAddUsageDescription": "This app saves timestamped inspection photos to your photo library."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1a1a2e"
+      },
+      "package": "com.sfdph.securetimestampcamera",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "This app requires camera access to capture forensically-timestamped inspection photos."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "This app requires location access to embed GPS coordinates in inspection photos for legal evidence."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "This app saves timestamped inspection photos to your photo library.",
+          "savePhotosPermission": "This app saves timestamped inspection photos to your photo library."
+        }
+      ]
+    ]
+  }
+}
